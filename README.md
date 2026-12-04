@@ -195,3 +195,7 @@ silently correcting the data.
 
 index.html is a static, frontend-only mock dashboard that Vercel can serve from the repo root. It simulates build output only; there is no build backend and no ISO is produced.
 
+## Related resources
+
+- [Ground Zero Uganda workshop kit](https://github.com/makm-asset-management/makm-2026-deployment/tree/main/00_ground_zero_uganda_core/workshop_kit)
+
