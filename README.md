@@ -198,4 +198,3 @@ index.html is a static, frontend-only mock dashboard that Vercel can serve from 
 ## Related resources
 
 - [Ground Zero Uganda workshop kit](https://github.com/makm-asset-management/makm-2026-deployment/tree/main/00_ground_zero_uganda_core/workshop_kit)
-
